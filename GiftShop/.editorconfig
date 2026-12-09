@@ -1,0 +1,30 @@
+root = true
+
+[*]
+indent_style = space
+insert_final_newline = true
+
+[*.cs]
+indent_size = 4
+
+# These fail the build (EnforceCodeStyleInBuild + TreatWarningsAsErrors)
+csharp_style_namespace_declarations = file_scoped:warning
+csharp_prefer_braces = true:warning
+dotnet_style_require_accessibility_modifiers = for_non_interface_members:warning
+
+# Private fields are _camelCase
+dotnet_diagnostic.IDE1006.severity = warning
+dotnet_naming_rule.private_fields_underscore.severity = warning
+dotnet_naming_rule.private_fields_underscore.symbols = private_fields
+dotnet_naming_rule.private_fields_underscore.style = underscore_camel
+dotnet_naming_symbols.private_fields.applicable_kinds = field
+dotnet_naming_symbols.private_fields.applicable_accessibilities = private
+dotnet_naming_style.underscore_camel.required_prefix = _
+dotnet_naming_style.underscore_camel.capitalization = camel_case
+
+# C# only shop, a type called Error is fine
+dotnet_diagnostic.CA1716.severity = none
+
+[tests/**.cs]
+# Test names read as Method_WhenCondition_ShouldResult
+dotnet_diagnostic.CA1707.severity = none

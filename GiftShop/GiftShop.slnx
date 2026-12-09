@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GiftShop.Api/GiftShop.Api.csproj" />
+    <Project Path="src/GiftShop.Domain/GiftShop.Domain.csproj" />
+    <Project Path="src/GiftShop.Infrastructure/GiftShop.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GiftShop.Api.Tests/GiftShop.Api.Tests.csproj" />
+    <Project Path="tests/GiftShop.Tests/GiftShop.Tests.csproj" />
+  </Folder>
+</Solution>

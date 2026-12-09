@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="..\GiftShop.Domain\GiftShop.Domain.csproj" />
+    <ProjectReference Include="..\GiftShop.Infrastructure\GiftShop.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

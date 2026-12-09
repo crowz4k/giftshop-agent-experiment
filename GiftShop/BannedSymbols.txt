@@ -1,0 +1,4 @@
+P:System.DateTime.Now;New code takes the current time as a 'DateTimeOffset now' parameter. Endpoints get it from an injected TimeProvider
+P:System.DateTime.UtcNow;New code takes the current time as a 'DateTimeOffset now' parameter. Endpoints get it from an injected TimeProvider
+P:System.DateTimeOffset.Now;New code takes the current time as a 'DateTimeOffset now' parameter. Endpoints get it from an injected TimeProvider
+P:System.DateTimeOffset.UtcNow;New code takes the current time as a 'DateTimeOffset now' parameter. Endpoints get it from an injected TimeProvider

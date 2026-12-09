@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build:*)",
+      "Bash(dotnet test:*)"
+    ],
+    "deny": [
+      "Edit(BannedSymbols.txt)",
+      "Edit(Directory.Build.props)",
+      "Edit(.editorconfig)",
+      "Edit(**/GlobalSuppressions.cs)",
+      "Read(**/appsettings.Production.json)"
+    ]
+  }
+}
